@@ -9,6 +9,7 @@ Mã khách không được ghi ở bất cứ đâu trong kho.
 import hashlib, os, pathlib, shutil, sys, zipfile
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
+sys.stdout.reconfigure(encoding="utf-8")
 SALT, VONG = b"rise-beyond-2026", 300_000
 CU = "else if(/^[a-z0-9-]+$/.test(id))try{const q=await fetch(`khach/${id}.json`);if(q.ok)g=await q.json()}catch{}"
 MOI = ("else if(/^[a-z0-9-]+$/.test(id))try{const S=crypto.subtle,B=v=>new TextEncoder().encode(v),"
